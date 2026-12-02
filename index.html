@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wajeeha Umar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1c1e21);--ink:light-dark(#0c0c0d,#ececee);--mute:light-dark(#5a5d63,#9ea2a9);--line:light-dark(#c9ccd1,#2f3237);--acc:#ff4f00;--accs:light-dark(#c53d00,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.58 Geist,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:56px;flex-wrap:wrap}
+nav b{font-weight:600;letter-spacing:-.01em;margin-right:auto}
+.nl{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nl a{flex:none;text-decoration:none;color:var(--mute);padding:10px 10px;border-radius:6px;font-size:15px}
+.nl a:hover,.nl a:focus-visible{color:var(--ink);background:var(--panel)}
+@media(max-width:700px){nav b{display:none}nav .wrap{gap:0}}
+header{padding-top:clamp(28px,4vw,52px)}
+h1{font-size:clamp(38px,6vw,56px);line-height:1.04;letter-spacing:-.03em;margin:0;font-weight:600}
+.role{font-size:clamp(18px,2.2vw,22px);color:var(--mute);margin:10px 0 0;max-width:62ch;text-wrap:balance}
+.role strong{color:var(--ink);font-weight:600}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--panel);text-decoration:none;font:500 15px Geist,sans-serif;color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.btn:focus-visible,.seg button:focus-visible,input:focus-visible,.chip:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.hrow{grid-template-columns:1fr}.links{justify-content:flex-start}}
+.scope{margin-top:26px;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding:16px 20px 0}
+.shead h2{margin:0;font-size:19px;font-weight:600;letter-spacing:-.01em}
+.shead p{margin:2px 0 0;color:var(--mute);font-size:15px;max-width:62ch}
+.fig{position:relative;height:clamp(250px,34vw,360px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Geist Mono",monospace;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px 28px;align-items:center;padding:14px 20px 18px;border-top:1px solid var(--line)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{min-height:44px;padding:0 14px;border:0;background:transparent;color:var(--ink);font:500 15px Geist,sans-serif;cursor:pointer;white-space:nowrap}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+.sl{display:flex;align-items:center;gap:12px}
+.sl label{color:var(--mute);font-size:15px;white-space:nowrap}
+input[type=range]{flex:1;accent-color:var(--acc);height:44px}
+.ro{display:flex;gap:22px;font-family:"Geist Mono",monospace}
+.ro div{display:grid}
+.ro span{font-size:13px;color:var(--mute);font-family:Geist,sans-serif}
+.ro output{font-size:24px;font-weight:500;white-space:nowrap}
+.ro .q{color:var(--accs)}
+.note{padding:0 20px 14px;color:var(--mute);font-size:13px;margin:0}
+@media(max-width:860px){.ctl{grid-template-columns:1fr}}
+section{padding-block:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
+h2.sec{font-size:clamp(28px,3.4vw,36px);line-height:1.08;letter-spacing:-.02em;margin:0 0 20px;font-weight:600;text-wrap:balance}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.lead{font-size:18px;max-width:64ch;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{padding:6px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:15px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;transition:opacity .2s,border-color .2s}
+.card.dim{opacity:.38}
+.card.hit{border-color:var(--acc)}
+.card h3{margin:0;font-size:20px;line-height:1.25;letter-spacing:-.01em;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mute);font-size:15px;margin:6px 0 10px}
+.meta .yr{white-space:nowrap}
+.card ul{margin:0;padding-left:18px}
+.card li{margin-bottom:6px}
+.card .rl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.card .rl a{font-size:15px;color:var(--accs);text-decoration-thickness:1px;text-underline-offset:3px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.feat{grid-column:1/-1}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mute)}
+.tl li.on::before{border-color:var(--acc);background:var(--acc)}
+.tl b{font-weight:600}
+.tl .yr{color:var(--mute);font-size:15px;white-space:nowrap}
+.tl p{margin:4px 0 0}
+.pub{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px;padding:18px 22px}
+.pub p{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:15px Geist,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.on{border-color:var(--acc)}
+.sk{display:grid;gap:18px}
+.sk h3{font-size:15px;color:var(--mute);font-weight:500;margin:0 0 8px}
+.hint{color:var(--mute);font-size:15px;margin:-8px 0 18px}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+.mail{font:500 clamp(18px,2.6vw,26px) "Geist Mono",monospace;overflow-wrap:anywhere;margin:6px 0 14px}
+.ll{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.ll a{display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center;text-decoration:none;border-bottom:1px solid var(--line)}
+.ll a span{color:var(--mute);font-size:15px;overflow-wrap:anywhere;text-align:right}
+.ll a:hover b{color:var(--accs)}
+footer{padding-block:28px;color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style></head><body>
+
+<nav><div class="wrap"><b>Wajeeha Umar</b><div class="nl scroll">
+<a href="#research">Research</a><a href="#projects">Projects</a><a href="#publication">Publication</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="wrap">
+  <div class="hrow">
+    <div>
+      <h1>Wajeeha Umar</h1>
+      <p class="role"><strong>Neuromorphic hardware · Spiking neuron design on FPGA</strong> · Hardware–software co-design</p>
+      <div class="facts"><span>Dallas, TX</span><span>U.S. Citizen</span><span>M.E. Microsystem Design</span><span>Prospective PhD student, Fall 2027</span></div>
+    </div>
+    <div class="links">
+      <a class="btn pri" href="#contact">Contact</a>
+      <a class="btn" href="https://github.com/UMARWAJEEHA">GitHub</a>
+      <a class="btn" href="https://huggingface.co/WajeehaUmar">Hugging Face</a>
+    </div>
+  </div>
+
+  <div class="scope" aria-label="Interactive spiking neuron demonstration">
+    <div class="shead">
+      <div><h2>How few bits does a spiking neuron need?</h2>
+      <p>A Leaky Integrate-and-Fire neuron, the model at the centre of my current research. The grey trace uses floating point; the orange trace runs the same neuron in fixed point. Lower the precision and watch the spikes drift or disappear.</p></div>
+    </div>
+    <div class="fig"><svg id="sv" role="img" aria-label="Membrane potential traces and spike raster"></svg></div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Arithmetic precision">
+        <button type="button" id="b32" data-b="0" aria-pressed="false">Float</button>
+        <button type="button" id="b8" data-b="8" aria-pressed="true">8-bit</button>
+        <button type="button" id="b6" data-b="6" aria-pressed="false">6-bit</button>
+        <button type="button" id="b4" data-b="4" aria-pressed="false">4-bit</button>
+      </div>
+      <div class="sl"><label for="cur">Input current</label><input id="cur" type="range" min="1.05" max="2.4" step="0.01" value="1.45"></div>
+      <div class="ro">
+        <div><span>Float spikes</span><output id="nf">0</output></div>
+        <div><span>Fixed-point</span><output id="nq" class="q">0</output></div>
+        <div><span>Timing error</span><output id="te">0</output></div>
+      </div>
+    </div>
+    <p class="note">Illustrative browser simulation (τ = 20 steps, threshold 1.0, reset to 0). It shows the kind of trade-off my research measures; it is not measured hardware data.</p>
+  </div>
+</header>
+
+<section id="research"><div class="wrap two">
+  <div>
+    <h2 class="sec">Making neuron dynamics cheap enough for hardware</h2>
+    <p class="lead">I am an electronics engineer and independent researcher studying how neuron dynamics can be realized efficiently in hardware. My current work builds LIF spiking neurons in Python and SystemVerilog and measures how far arithmetic precision can be reduced before neuron behavior and accuracy break down. I bring a Master of Engineering in Microsystem Design, an IEEE-published FPGA system in Verilog HDL, and over four years of university teaching in integrated circuits, microcontrollers and control engineering.</p>
+    <p class="lead" style="margin-top:14px">I am seeking a PhD in Electrical and Computer Engineering to study neuromorphic hardware that connects device-level neuron dynamics with circuit and system design.</p>
+  </div>
+  <div>
+    <h3 style="margin:6px 0 12px;font-size:17px;font-weight:600">Research interests</h3>
+    <ul class="tags">
+      <li>Neuromorphic and spiking neural network hardware</li><li>Neuron dynamics and their hardware realization</li><li>Bridging emerging neuron devices with digital and FPGA systems</li><li>Low-precision AI accelerators on FPGAs</li><li>Hardware–software co-design</li><li>Energy-efficient edge intelligence</li>
+    </ul>
+    <h3 style="margin:26px 0 12px;font-size:17px;font-weight:600">Education</h3>
+    <ol class="tl">
+      <li class="on"><b>Master of Engineering, Microsystem Design</b> <span class="yr">· 2014</span><p>NED University of Engineering &amp; Technology, Karachi, Pakistan</p></li>
+      <li><b>Bachelor of Engineering, Electronics Engineering</b> <span class="yr">· 2012</span><p>Dawood University of Engineering &amp; Technology, Karachi, Pakistan</p></li>
+    </ol>
+    <p style="color:var(--mute);font-size:15px;margin:0">Relevant coursework: Neural Networks and Fuzzy Logic; Analog VLSI Design; Digital Electronics and Solid-State Devices; Microfabrication Techniques; Control Engineering; Automation and Robotics</p>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="sec">Research projects</h2>
+  <p class="hint">Pick a skill below in the Skills section to see which projects use it.</p>
+  <div class="grid3">
+    <article class="card feat" data-t="snn lif fixed sv py cocotb gha hf fpga">
+      <h3>Low-Precision Spiking Neuron Hardware on FPGA</h3>
+      <div class="meta"><span>Independent research</span><span class="yr">2024 – present</span></div>
+      <ul>
+        <li>Studying how much arithmetic precision a spiking neural-network accelerator needs: how accuracy, hardware resources and energy change as fixed-point bit width is reduced.</li>
+        <li>Built floating-point, 8-bit and 6-bit fixed-point LIF neuron models in Python and compared their membrane and spiking behavior against the floating-point baseline.</li>
+        <li>Developing a bit-accurate Python reference model with matching SystemVerilog hardware for a time-multiplexed neuron layer, verified bit for bit with automated cocotb tests run through GitHub Actions.</li>
+        <li>Published an interactive LIF neuron demonstration on Hugging Face Spaces and an open research knowledge base on neuromorphic processors and FPGA AI accelerators.</li>
+      </ul>
+      <div class="rl"><a href="https://github.com/UMARWAJEEHA/Neuromorphic-notes">Neuromorphic-notes on GitHub</a><a href="https://huggingface.co/WajeehaUmar">Neuron demo on Hugging Face</a></div>
+    </article>
+    <article class="card" data-t="verilog fpga fsm uart sensing xilinx">
+      <h3>Sensor-Driven Parking Management System on FPGA</h3>
+      <div class="meta"><span>Published, IEEE ICOSST</span><span class="yr">2014</span></div>
+      <ul>
+        <li>Real-time controller in Verilog HDL on a Xilinx Spartan-3E FPGA that reads four infrared vehicle sensors, tracks slot occupancy, and drives the gate motor and traffic lights.</li>
+        <li>Parallel finite state machines for sensing and control, plus a UART receiver for RFID-based vehicle identification at about 19,200 baud from a 50 MHz clock.</li>
+        <li>Deterministic, low-latency decisions compared with microcontroller-based designs; verified in Xilinx ISE and ISim and on hardware.</li>
+      </ul>
+      <div class="rl"><a href="https://github.com/UMARWAJEEHA/FPGA-Smart-Parking-System">FPGA-Smart-Parking-System on GitHub</a></div>
+    </article>
+    <article class="card" data-t="embc aws py web">
+      <h3>Embedded System Data Integration with Cloud</h3>
+      <div class="meta"><span>Embedded systems</span></div>
+      <ul><li>Designed a hardware–software pipeline that sends embedded system data to AWS cloud services.</li></ul>
+    </article>
+    <article class="card" data-t="web embc">
+      <h3>Web-Based Visualization for Embedded Systems</h3>
+      <div class="meta"><span>Embedded systems</span></div>
+      <ul><li>Real-time monitoring dashboard for embedded system data using HTML, CSS, Bootstrap and JavaScript.</li></ul>
+    </article>
+  </div>
+</div></section>
+
+<section id="publication"><div class="wrap">
+  <h2 class="sec">Publication</h2>
+  <div class="pub"><p>Umar, W., Alam, F., and Shah, S. M. U. A. “Optimized Design of a Parking Management System Using FPGA.” <i>2014 International Conference on Open Source Systems and Technologies (ICOSST)</i>, Lahore, Pakistan, pp. 192–196. IEEE.</p>
+  <p style="margin-top:10px"><a href="https://doi.org/10.1109/ICOSST.2014.7029343" style="color:var(--accs)">DOI: 10.1109/ICOSST.2014.7029343</a></p></div>
+</div></section>
+
+<section id="experience"><div class="wrap two">
+  <div>
+    <h2 class="sec">Teaching and experience</h2>
+    <ol class="tl">
+      <li class="on"><b>Independent research: spiking neuron hardware</b> <span class="yr">· 2024 – present</span><p>United States</p></li>
+      <li><b>Independent study and professional development</b> <span class="yr">· 2017 – 2023</span><p>Self-directed study in FPGA design, digital systems and machine learning after relocating to the United States, building the foundation for current neuromorphic hardware research.</p></li>
+      <li><b>Lecturer, Technology Department</b> <span class="yr">· Aug 2012 – Dec 2016</span><p>Preston University, Karachi. Taught Integrated Circuits; Microcontrollers and Interfacing Techniques; Control Engineering; Advanced Electronics; Filter Synthesis and Analysis; Power Electronics; Circuit Theory II; Power Distribution Analysis; Electrical Machine Theory and Design.</p></li>
+      <li><b>Lecturer (Contract)</b> <span class="yr">· Mar 2012 – Dec 2014</span><p>Dawood University of Engineering &amp; Technology, Karachi. Taught undergraduate electronics engineering courses.</p></li>
+    </ol>
+  </div>
+  <div>
+    <h3 style="margin:10px 0 12px;font-size:17px;font-weight:600">Industry internships</h3>
+    <ol class="tl">
+      <li><b>Production, Maintenance and Service</b> <span class="yr">· Feb – Mar 2011</span><p>People Steel Mill, Karachi</p></li>
+      <li><b>Energy Conservation Department</b> <span class="yr">· Aug – Sep 2010</span><p>Bin Qasim Thermal Power Station, KESC</p></li>
+      <li><b>BTS Site Maintenance</b> <span class="yr">· Jul – Aug 2010</span><p>PTCL, Karachi</p></li>
+    </ol>
+    <h3 style="margin:10px 0 12px;font-size:17px;font-weight:600">Professional training</h3>
+    <ul class="tags"><li>AVR Microcontroller Programming</li><li>PLC and Electro-Pneumatic Control</li><li>Industrial Automation and Instrumentation</li><li>Technology Entrepreneurship</li></ul>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="sec">Technical skills</h2>
+  <p class="hint">Select a skill to highlight the projects that use it; select it again to clear.</p>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<section id="contact" style="border-bottom:0"><div class="wrap contact">
+  <div>
+    <h2 class="sec">Get in touch</h2>
+    <p class="lead">I am applying to ECE PhD programs for Fall 2027 and would welcome a conversation about neuromorphic hardware research.</p>
+    <p class="mail" id="em">wajeeha.mikhan@gmail.com</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <button class="btn pri" type="button" id="cp">Copy email</button>
+      <a class="btn" href="mailto:wajeeha.mikhan@gmail.com">Open in mail app</a>
+    </div>
+  </div>
+  <ul class="ll">
+    <li><a href="https://github.com/UMARWAJEEHA"><b>GitHub</b><span>github.com/UMARWAJEEHA</span></a></li>
+    <li><a href="https://huggingface.co/WajeehaUmar"><b>Hugging Face</b><span>huggingface.co/WajeehaUmar</span></a></li>
+    <li><a href="https://orcid.org/0009-0009-1723-5723"><b>ORCID</b><span>0009-0009-1723-5723</span></a></li>
+    <li><a href="https://www.linkedin.com/in/wajeeha-umar-76146440/"><b>LinkedIn</b><span>wajeeha-umar</span></a></li>
+  </ul>
+</div></section>
+
+<footer class="wrap">Wajeeha Umar · Dallas, Texas</footer>
+
+<script>
+{
+const S=[
+ ["Neuromorphic and AI hardware",[["snn","Spiking neural networks"],["lif","LIF neuron modeling"],["fixed","Fixed-point and low-precision arithmetic"],["nnhw","Neural-network hardware"],["ml","Machine learning fundamentals"]]],
+ ["Hardware design",[["verilog","Verilog HDL"],["sv","SystemVerilog"],["fpga","FPGA design"],["xilinx","Xilinx Spartan-3E, ISE, ISim"],["fsm","FSM / ASMD design"],["dld","Digital logic design"],["vlsi","VLSI fundamentals"]]],
+ ["Verification",[["bitacc","Bit-accurate reference modeling"],["cocotb","cocotb"],["gha","GitHub Actions CI"]]],
+ ["Embedded and sensing",[["embc","Embedded C"],["mcu","PIC, AVR and 8051 microcontrollers"],["sensing","Infrared and RFID sensing"],["uart","UART and RF communication"]]],
+ ["Programming and tools",[["py","Python (NumPy)"],["c","C/C++"],["matlab","MATLAB and Simulink"],["web","JavaScript, HTML/CSS"],["sql","SQL"],["git","Git"],["aws","AWS"],["hf","Hugging Face Spaces"]]]
+];
+const alias={nnhw:"snn",bitacc:"sv",dld:"verilog",vlsi:"fpga",ml:"snn",git:"gha",c:"embc",mcu:"embc",matlab:"py",sql:"web"};
+const sk=document.getElementById('sk');
+sk.innerHTML=S.map(([h,a])=>'<div><h3>'+h+'</h3><div class="chips">'+a.map(([k,l])=>'<button type="button" class="chip" id="sk-'+k+'" data-k="'+k+'" aria-pressed="false">'+l+'</button>').join('')+'</div></div>').join('');
+const cards=[...document.querySelectorAll('.card')];
+let sel=null;
+sk.addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  sel=sel===b.dataset.k?null:b.dataset.k;
+  sk.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===sel));
+  const k=sel&&(alias[sel]||sel);
+  cards.forEach(c=>{const t=c.dataset.t.split(' ');const h=k&&(t.includes(sel)||t.includes(k));c.classList.toggle('hit',!!h);c.classList.toggle('dim',!!k&&!h)});
+  if(sel){const f=cards.find(c=>c.classList.contains('hit'));if(f&&f.getBoundingClientRect().top>innerHeight)f.scrollIntoView({block:'center'})}
+});
+
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('wajeeha.mikhan@gmail.com');cp.textContent='Copied'}
+  catch(err){const r=document.createRange();r.selectNodeContents(document.getElementById('em'));const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected, press Ctrl+C'}
+  setTimeout(()=>cp.textContent='Copy email',2200);
+});
+
+const N=260,TAU=20,VTH=1;
+let bits=8;
+const q=(x,f)=>{const st=2**-f;return Math.min(Math.max(Math.round(x/st)*st,0),2-st)};
+function run(I,b){
+  const f=b?b-2:0,v=[],sp=[];let x=0;
+  const al=b?q(1-1/TAU,f):1-1/TAU;
+  for(let t=0;t<N;t++){
+    const it=t<15?0:I*(1+0.3*Math.sin(t/14));
+    const inp=b?q(it/TAU,f):it/TAU;
+    x=b?q(x*al+inp,f):x*al+inp;
+    if(x>=VTH){v.push(1.18);sp.push(t);x=0}else v.push(x);
+  }
+  return{v,sp};
+}
+const sv=document.getElementById('sv'),cur=document.getElementById('cur');
+const nf=document.getElementById('nf'),nq=document.getElementById('nq'),te=document.getElementById('te');
+function draw(){
+  const W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;
+  const I=+cur.value,F=run(I,0),Q=bits?run(I,bits):F;
+  const L=W<520?14:46,R=W<520?14:92,T=16,rh=16,B=2*rh+30;
+  const ph=H-T-B,X=t=>L+t*(W-L-R)/(N-1),Y=v=>T+ph-(v+0.05)/1.28*ph;
+  const path=a=>a.map((v,t)=>(t?'L':'M')+X(t).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+  const ry1=H-B+14,ry2=ry1+rh+4;
+  const tk=(a,y,c)=>a.map(t=>'<line x1="'+X(t).toFixed(1)+'" x2="'+X(t).toFixed(1)+'" y1="'+y+'" y2="'+(y+rh-2)+'" stroke="'+c+'" stroke-width="2"/>').join('');
+  let g='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(VTH)+'" y2="'+Y(VTH)+'" stroke="var(--mute)" stroke-dasharray="4 5" stroke-width="1"/>';
+  g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="var(--line)" stroke-width="1"/>';
+  g+='<path d="'+path(F.v)+'" fill="none" stroke="var(--mute)" stroke-width="1.6" opacity=".7"/>';
+  if(bits)g+='<path d="'+path(Q.v)+'" fill="none" stroke="#ff4f00" stroke-width="2.2" stroke-linejoin="round"/>';
+  g+=tk(F.sp,ry1,'var(--mute)')+tk(Q.sp,ry2,'#ff4f00');
+  if(W>=520){
+    g+='<text x="'+(W-R+8)+'" y="'+(Y(VTH)+4)+'">threshold</text>';
+    g+='<text x="'+(W-R+8)+'" y="'+(ry1+12)+'">float</text>';
+    g+='<text x="'+(W-R+8)+'" y="'+(ry2+12)+'" style="fill:var(--accs)">'+(bits?bits+'-bit':'float')+'</text>';
+    g+='<text x="'+(W-R+8)+'" y="'+(Y(0)+4)+'">rest</text>';
+  }
+  sv.innerHTML=g;
+  nf.textContent=F.sp.length;nq.textContent=Q.sp.length;
+  let e=0;const m=Math.min(F.sp.length,Q.sp.length);for(let i=0;i<m;i++)e+=Math.abs(F.sp[i]-Q.sp[i]);
+  te.textContent=!bits?'0 steps':(Q.sp.length?(m?(e/m).toFixed(1):'—')+' steps':'no spikes');
+}
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  bits=+b.dataset.b;document.querySelectorAll('.seg button').forEach(o=>o.setAttribute('aria-pressed',o===b));draw();
+}));
+cur.addEventListener('input',draw);
+const ro=new ResizeObserver(draw);ro.observe(sv);
+draw();
+}
+</script>
+</body></html>
